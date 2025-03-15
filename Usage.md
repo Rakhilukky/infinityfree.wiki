@@ -27,6 +27,12 @@ response = Bypasse.post(
 print(response.text)
 ```
 
+you can also use a custom variable
+
+```python
+import infinityfree
+rr3 = infinityfree.Bypasse()
+```
 ---
 [⬅️ Back to Home](https://github.com/Rakhilukky/infinityfree/wiki/Home)
 ```
