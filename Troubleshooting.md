@@ -1,5 +1,3 @@
-
-```md
 # 🛠️ Troubleshooting
 
 ## **1️⃣ "403 Forbidden" Error**
@@ -21,5 +19,3 @@ pip install requests pycryptodome
 ---
 [⬅️ Back to Home](https://github.com/Rakhilukky/infinityfree/wiki/Home)
 ```
-
----
