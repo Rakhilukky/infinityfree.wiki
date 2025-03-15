@@ -15,3 +15,5 @@
 ---
 [⬅️ Back to Home](https://github.com/Rakhilukky/infinityfree/wiki/Home)
 ```
+
+---
