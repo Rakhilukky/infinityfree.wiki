@@ -1,3 +1,4 @@
+```md
 # 🔍 How It Works
 
 💡 **InfinityFree uses security measures like:**
@@ -13,3 +14,6 @@
 
 ---
 [⬅️ Back to Home](https://github.com/Rakhilukky/infinityfree/wiki/Home)
+```
+
+---
